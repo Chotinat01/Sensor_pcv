@@ -312,27 +312,27 @@ class _SensorPageState extends State<SensorPage>
           ),
           const Spacer(),
           // ── ไอคอน refresh (อ่านค่าใหม่ทันที) ──
-          GestureDetector(
-            onTap: _fetchData,
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
-              decoration: BoxDecoration(
-                color: Colors.white.withOpacity(0.07),
-                borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: Colors.white.withOpacity(0.2)),
-              ),
-              child: const Column(
-                children: [
-                  Icon(Icons.refresh_rounded,
-                      color: Colors.white70, size: 26),
-                  SizedBox(height: 4),
-                  Text('รีเฟรช',
-                      style:
-                          TextStyle(color: Colors.white54, fontSize: 12)),
-                ],
-              ),
-            ),
-          ),
+          // GestureDetector(
+          //   onTap: _fetchData,
+          //   child: Container(
+          //     padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+          //     decoration: BoxDecoration(
+          //       color: Colors.white.withOpacity(0.07),
+          //       borderRadius: BorderRadius.circular(12),
+          //       border: Border.all(color: Colors.white.withOpacity(0.2)),
+          //     ),
+          //     child: const Column(
+          //       children: [
+          //         Icon(Icons.refresh_rounded,
+          //             color: Colors.white70, size: 26),
+          //         SizedBox(height: 4),
+          //         Text('รีเฟรช',
+          //             style:
+          //                 TextStyle(color: Colors.white54, fontSize: 12)),
+          //       ],
+          //     ),
+          //   ),
+          // ),
         ],
       ),
     );
